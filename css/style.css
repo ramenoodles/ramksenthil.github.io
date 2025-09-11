@@ -28,6 +28,6 @@ figcaption{
 }
 
 img{
-    width: 100%;
-    height: auto;
+    width: "500";
+    height: "600";
 }
